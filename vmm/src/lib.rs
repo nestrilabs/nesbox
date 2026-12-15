@@ -21,6 +21,7 @@ pub mod regs;
 pub mod renderer;
 pub mod seccomp;
 pub mod serial;
+#[cfg(feature = "virgl")]
 pub mod stats;
 pub mod virtiofsd;
 pub mod vm;
